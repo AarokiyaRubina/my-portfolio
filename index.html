@@ -4,202 +4,383 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MY PORTFOLIO</title>
-    <link rel="stylesheet" href="my port.css">
+    <title>Aarokiya Rubina A | 3D Portfolio</title>
+    <link rel="stylesheet" href="my port.css?v=10">
 </head>
 
 <body>
-  
+    <div id="scroll-progress" aria-hidden="true"></div>
+    <canvas id="bg-3d" aria-hidden="true"></canvas>
 
-<nav>
-    <h2>MY PORTFOLIO</h2>
-    <div class="menu-icon" id="menu-icon">
+    <nav>
+        <h2>MY PORTFOLIO</h2>
+        <div class="menu-icon" id="menu-icon" aria-label="Toggle navigation" role="button" tabindex="0">&#9776;</div>
+        <ul id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
 
-    </div>
-    <ul id="nav-links">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-    </ul>
-</nav>
-
-  
     <section id="home">
-  <h1 id="name">AAROKIYA RUBINA .A</h1>
-<h3><span class="typing"></span></h3>
-    <p>Passionate developer skilled in MERN Stack and Python, building responsive and user-friendly web applications.</p>
+        <div class="hero-container">
+            <div class="hero-text">
+                <h1 id="name">AAROKIYA RUBINA .A</h1>
+                <h3><span class="typing"></span></h3>
+                <p>Passionate developer skilled in MERN Stack and Python, building responsive and user-friendly web applications.</p>
 
-    <!-- <a href="Rubina_Resume.pdf" download>Download Resume</a> -->
+                <div class="hero-actions">
+                    <button type="button" class="btn-primary" id="open-resume-btn">📄 View Resume</button>
+                    <a href="#projects" class="btn-secondary">🚀 Explore Projects</a>
+                </div>
+            </div>
 
-   
-    <div class="hero-img">
-        <div class="img-frame">
-            <img src="new/WhatsApp Image 2026-03-10 at 8.59.23 PM (1).jpeg" alt="Rubina Photo">
+            <div class="hero-visual">
+                <div class="hero-img">
+                    <div class="orbit-ring orbit-ring-1" aria-hidden="true"></div>
+                    <div class="img-frame">
+                        <img src="new/WhatsApp Image 2026-03-10 at 8.59.23 PM (1).jpeg" alt="Aarokiya Rubina Photo">
+                    </div>
+                </div>
+            </div>
         </div>
-    </div>
-</section>
+    </section>
 
-  
     <section id="about" class="hidden">
-        <h2>About Me</h2>
+        <div class="section-inner">
+            <h2>About Me</h2>
 
-        <p>
-           I'm Aarokiya Rubina A, a Computer Science Engineering student and aspiring <span>Full Stack Developer</span>
-            specializing in the MERN stack. I enjoy building responsive and user-friendly web applications while
-            continuously learning new technologies. My goal is to develop efficient solutions that solve real-world
-            problems and contribute to innovative software projects.
-        </p>
-
+            <div class="about-card">
+                <p>
+                    I'm Aarokiya Rubina A, a Computer Science Engineering student and aspiring <span>Full Stack Developer</span>
+                    specializing in the MERN stack. I enjoy building responsive and user-friendly web applications while
+                    continuously learning new technologies. My goal is to develop efficient solutions that solve real-world
+                    problems and contribute to innovative software projects.
+                </p>
+            </div>
+        </div>
     </section>
 
-  
+    <section id="education" class="hidden">
+        <div class="section-inner">
+            <h2>Education &amp; Journey</h2>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot" aria-hidden="true"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-tag">Undergraduate</span>
+                        <h3>B.E. Computer Science &amp; Engineering</h3>
+                        <p>Building a strong foundation in data structures, algorithms, object-oriented programming (C++, Java, Python), and database systems.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot" aria-hidden="true"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-tag">Specialization</span>
+                        <h3>Full Stack MERN Development</h3>
+                        <p>Designing responsive web interfaces with HTML, CSS, JavaScript, and React alongside backend APIs and MongoDB CRUD workflows.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot" aria-hidden="true"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-tag">Hands-On Projects</span>
+                        <h3>Real-World Web Applications</h3>
+                        <p>Applied full-stack skills across e-commerce, car rental booking, hospital management, and modern product showcase interfaces.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <section id="skills" class="hidden">
+        <div class="section-inner">
+            <h2>Technical Skills</h2>
+            <p class="section-subtitle">Click any 3D skill card to flip it</p>
 
-        <h2>Technical Skills</h2>
+            <div class="skills-container">
+                <div class="skill-card" data-focus="Semantic layouts & accessibility" tabindex="0" role="button" aria-label="HTML skill card, click to flip">
+                    <div class="skill-card-inner">
+                        <div class="skill-face skill-front">
+                            <img src="https://cdn-icons-png.flaticon.com/512/732/732212.png" alt="HTML">
+                            <p>HTML</p>
+                        </div>
+                        <div class="skill-face skill-back">
+                            <h4>HTML5</h4>
+                            <p>Semantic structure, forms &amp; responsive markup</p>
+                        </div>
+                    </div>
+                </div>
 
-        <div class="skills-container">
+                <div class="skill-card" data-focus="Flexbox, Grid & 3D transforms" tabindex="0" role="button" aria-label="CSS skill card, click to flip">
+                    <div class="skill-card-inner">
+                        <div class="skill-face skill-front">
+                            <img src="https://cdn-icons-png.flaticon.com/512/732/732190.png" alt="CSS">
+                            <p>CSS</p>
+                        </div>
+                        <div class="skill-face skill-back">
+                            <h4>CSS3</h4>
+                            <p>Flexbox, Grid, animations &amp; 3D transforms</p>
+                        </div>
+                    </div>
+                </div>
 
-            <div class="skill-card">
-                <img src="https://cdn-icons-png.flaticon.com/512/732/732212.png">
-                <p>HTML</p>
+                <div class="skill-card" data-focus="DOM, ES6+ & async logic" tabindex="0" role="button" aria-label="JavaScript skill card, click to flip">
+                    <div class="skill-card-inner">
+                        <div class="skill-face skill-front">
+                            <img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png" alt="JavaScript">
+                            <p>JavaScript</p>
+                        </div>
+                        <div class="skill-face skill-back">
+                            <h4>JavaScript</h4>
+                            <p>Interactive UI, ES6+ &amp; DOM manipulation</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-focus="Components & state management" tabindex="0" role="button" aria-label="React skill card, click to flip">
+                    <div class="skill-card-inner">
+                        <div class="skill-face skill-front">
+                            <img src="https://cdn-icons-png.flaticon.com/512/1126/1126012.png" alt="React">
+                            <p>React</p>
+                        </div>
+                        <div class="skill-face skill-back">
+                            <h4>React</h4>
+                            <p>Reusable UI components &amp; dynamic views</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-focus="NoSQL schemas & CRUD" tabindex="0" role="button" aria-label="MongoDB skill card, click to flip">
+                    <div class="skill-card-inner">
+                        <div class="skill-face skill-front">
+                            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB">
+                            <p>MongoDB</p>
+                        </div>
+                        <div class="skill-face skill-back">
+                            <h4>MongoDB</h4>
+                            <p>Document storage &amp; full-stack CRUD</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-focus="Scripting & problem solving" tabindex="0" role="button" aria-label="Python skill card, click to flip">
+                    <div class="skill-card-inner">
+                        <div class="skill-face skill-front">
+                            <img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png" alt="Python">
+                            <p>Python</p>
+                        </div>
+                        <div class="skill-face skill-back">
+                            <h4>Python</h4>
+                            <p>Clean scripting &amp; algorithmic problem solving</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-focus="OOP & Data Structures" tabindex="0" role="button" aria-label="C++ skill card, click to flip">
+                    <div class="skill-card-inner">
+                        <div class="skill-face skill-front">
+                            <img src="https://cdn-icons-png.flaticon.com/512/6132/6132222.png" alt="C++">
+                            <p>C++</p>
+                        </div>
+                        <div class="skill-face skill-back">
+                            <h4>C++</h4>
+                            <p>Data structures, algorithms &amp; OOP</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-focus="Object-oriented applications" tabindex="0" role="button" aria-label="Java skill card, click to flip">
+                    <div class="skill-card-inner">
+                        <div class="skill-face skill-front">
+                            <img src="https://cdn-icons-png.flaticon.com/512/226/226777.png" alt="Java">
+                            <p>Java</p>
+                        </div>
+                        <div class="skill-face skill-back">
+                            <h4>Java</h4>
+                            <p>Core OOP &amp; structured backend concepts</p>
+                        </div>
+                    </div>
+                </div>
             </div>
-
-            <div class="skill-card">
-                <img src="https://cdn-icons-png.flaticon.com/512/732/732190.png">
-                <p>CSS</p>
-            </div>
-
-            <div class="skill-card">
-                <img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png">
-                <p>JavaScript</p>
-            </div>
-
-            <div class="skill-card">
-                <img src="https://cdn-icons-png.flaticon.com/512/1126/1126012.png">
-                <p>React</p>
-            </div>
-
-            <div class="skill-card">
-                <img src="https://images.seeklogo.com/logo-png/48/1/mongodb-logo-png_seeklogo-481256.png">
-                <p>MongoDB</p>
-            </div>
-
-            <div class="skill-card">
-                <img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png">
-                <p>Python</p>
-            </div>
-
-            <div class="skill-card">
-                <img src="https://cdn-icons-png.flaticon.com/512/6132/6132222.png">
-                <p>C++</p>
-            </div>
-
-            <div class="skill-card">
-                <img src="https://cdn-icons-png.flaticon.com/512/226/226777.png">
-                <p>Java</p>
-            </div>
-
         </div>
-
     </section>
 
-   
     <section id="projects" class="hidden">
+        <div class="section-inner">
+            <h2>My Projects</h2>
 
-        <h2>My Projects</h2>
+            <div class="projects-grid">
+                <div class="project" data-project="ecommerce">
+                    <h3>🛒 E-Commerce Website</h3>
+                    <p>
+                        Built a Full Stack MERN web application with product listing, shopping cart,
+                        and user authentication. Implemented CRUD operations and responsive UI design.
+                    </p>
+                    <div class="project-tags">
+                        <span>MongoDB</span><span>Express</span><span>React</span><span>Node.js</span>
+                    </div>
+                    <button type="button" class="project-btn">View Details →</button>
+                </div>
 
-        <div class="project">
+                <div class="project" data-project="car-rental">
+                    <h3>🚗 Car Rental Web Application</h3>
+                    <p>
+                        Developed a vehicle listing and booking interface using HTML, CSS, and JavaScript
+                        with responsive layout and interactive UI elements.
+                    </p>
+                    <div class="project-tags">
+                        <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+                    </div>
+                    <button type="button" class="project-btn">View Details →</button>
+                </div>
 
-            <h3>🛒 E-Commerce Website</h3>
-            <p>
-                Built a Full Stack MERN web application with product listing, shopping cart,
-                and user authentication. Implemented CRUD operations and responsive UI design.
-            </p>
+                <div class="project" data-project="hospital">
+                    <h3>🏥 Hospital Management Portal</h3>
+                    <p>
+                        Designed a basic system to manage patient information and appointments with
+                        simple data handling and structured interface.
+                    </p>
+                    <div class="project-tags">
+                        <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+                    </div>
+                    <button type="button" class="project-btn">View Details →</button>
+                </div>
 
+                <div class="project" data-project="furniture">
+                    <h3>🪑 Furniture Products Website UI</h3>
+                    <p>
+                        Created a responsive product showcase website focusing on layout design,
+                        product display, and modern UI styling.
+                    </p>
+                    <div class="project-tags">
+                        <span>HTML5</span><span>CSS3</span><span>Responsive UI</span>
+                    </div>
+                    <button type="button" class="project-btn">View Details →</button>
+                </div>
+            </div>
         </div>
-
-        <div class="project">
-
-            <h3>🚗 Car Rental Web Application</h3>
-            <p>
-                Developed a vehicle listing and booking interface using HTML, CSS, and JavaScript
-                with responsive layout and interactive UI elements.
-            </p>
-
-        </div>
-
-        <div class="project">
-
-            <h3>🏥 Hospital Management Portal</h3>
-            <p>
-                Designed a basic system to manage patient information and appointments with
-                simple data handling and structured interface.
-            </p>
-
-        </div>
-
-        <div class="project">
-
-            <h3>🪑 Furniture Products Website UI</h3>
-            <p>
-                Created a responsive product showcase website focusing on layout design,
-                product display, and modern UI styling.
-            </p>
-
-        </div>
-
     </section>
-
-   
 
     <section id="contact" class="hidden">
+        <div class="section-inner">
+            <h2>Contact Me</h2>
 
-        <h2>Contact Me</h2>
+            <div class="contact-layout">
+                <div class="contact-container">
+                    <a href="tel:+919791210028" class="contact-card">
+                        <h3>📞 Phone</h3>
+                        <p>+91 9791210028</p>
+                    </a>
 
-        <div class="contact-container">
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rubina3106@gmail.com" target="_blank" rel="noopener noreferrer" class="contact-card">
+                        <h3>📧 Email</h3>
+                        <p>rubina3106@gmail.com</p>
+                    </a>
 
-            <a href="tel:+919791210028" class="contact-card">
-                <h3>📞 Phone</h3>
-                <p>+91 9791210028</p>
-            </a>
+                    <a href="https://www.linkedin.com/in/rubina3106" target="_blank" rel="noopener noreferrer" class="contact-card">
+                        <h3>💼 LinkedIn</h3>
+                        <p>linkedin.com/in/rubina3106</p>
+                    </a>
 
-            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rubina3106@gmail.com" target="_blank"
-                class="contact-card">
-                <h3>📧 Email</h3>
-                <p>rubina3106@gmail.com</p>
-            </a>
+                    <a href="https://github.com/AarokiyaRubina" target="_blank" rel="noopener noreferrer" class="contact-card">
+                        <h3>💻 GitHub</h3>
+                        <p>github.com/AarokiyaRubina</p>
+                    </a>
 
-            <a href="https://www.linkedin.com/in/rubina3106" target="_blank" class="contact-card">
-                <h3>💼 LinkedIn</h3>
-                <p>linkedin.com/in/rubina3106</p>
-            </a>
+                    <div class="contact-card">
+                        <h3>📍 Location</h3>
+                        <p>Devakottai, Tamil Nadu</p>
+                    </div>
+                </div>
 
-            <a href="https://github.com/AarokiyaRubina" target="_blank" class="contact-card">
-                <h3>💻 GitHub</h3>
-                <p>github.com/AarokiyaRubina</p>
-            </a>
-
-            <div class="contact-card">
-                <h3>📍 Location</h3>
-                <p>Devakottai, Tamil Nadu</p>
+                <form class="contact-form" id="contact-form" novalidate>
+                    <h3>Send a Message</h3>
+                    <div class="form-group">
+                        <label for="sender-name">Your Name</label>
+                        <input type="text" id="sender-name" name="name" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="sender-email">Your Email</label>
+                        <input type="email" id="sender-email" name="email" placeholder="you@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="sender-message">Message</label>
+                        <textarea id="sender-message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary form-submit">Send via Email ✉️</button>
+                </form>
             </div>
-
         </div>
-
     </section>
 
-
-
-   
     <footer>
-
         <p>© 2026 Aarokiya Rubina A | Portfolio</p>
-
     </footer>
 
+    <button type="button" id="back-to-top" aria-label="Back to top" title="Back to top">&#8593;</button>
+
+    <!-- 3D PROJECT DETAILS MODAL -->
+    <div class="modal-overlay" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+        <div class="modal-box">
+            <button type="button" class="modal-close" data-close-modal aria-label="Close modal">&times;</button>
+            <h3 id="modal-project-title"></h3>
+            <p class="modal-desc" id="modal-project-desc"></p>
+            <div class="modal-subtitle">Key Highlights</div>
+            <ul class="modal-list" id="modal-project-highlights"></ul>
+            <div class="modal-subtitle">Technologies Used</div>
+            <div class="project-tags" id="modal-project-tags"></div>
+        </div>
+    </div>
+
+    <!-- 3D RESUME PREVIEW & PRINT MODAL -->
+    <div class="modal-overlay" id="resume-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title">
+        <div class="modal-box resume-box">
+            <button type="button" class="modal-close" data-close-modal aria-label="Close resume">&times;</button>
+            <div class="resume-header">
+                <div>
+                    <h3 id="resume-modal-title">AAROKIYA RUBINA A</h3>
+                    <p class="resume-role">Aspiring Full Stack Developer | MERN Stack &amp; Python</p>
+                </div>
+                <button type="button" class="btn-primary" id="print-resume-btn">🖨️ Print / Save PDF</button>
+            </div>
+            <div class="resume-body" id="resume-printable">
+                <div class="resume-block">
+                    <h4>Contact</h4>
+                    <p>Devakottai, Tamil Nadu &bull; +91 9791210028 &bull; rubina3106@gmail.com</p>
+                    <p>GitHub: github.com/AarokiyaRubina &bull; LinkedIn: linkedin.com/in/rubina3106</p>
+                </div>
+                <div class="resume-block">
+                    <h4>Profile</h4>
+                    <p>Computer Science Engineering student and aspiring Full Stack Developer specializing in the MERN stack, focused on building responsive and user-friendly web applications.</p>
+                </div>
+                <div class="resume-block">
+                    <h4>Technical Skills</h4>
+                    <p>HTML, CSS, JavaScript, React, MongoDB, Python, C++, Java</p>
+                </div>
+                <div class="resume-block">
+                    <h4>Projects</h4>
+                    <ul>
+                        <li><strong>E-Commerce Website:</strong> Full Stack MERN app with product listing, shopping cart, authentication, and CRUD operations.</li>
+                        <li><strong>Car Rental Web Application:</strong> Responsive vehicle listing and booking interface using HTML, CSS, and JavaScript.</li>
+                        <li><strong>Hospital Management Portal:</strong> Patient information and appointment management interface.</li>
+                        <li><strong>Furniture Products Website UI:</strong> Responsive product showcase with modern UI styling.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="myportfolio.js?v=10"></script>
 </body>
-<script src="myportfolio.js"></script>
 
 </html>
